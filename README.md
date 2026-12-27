@@ -1,2 +1,40 @@
-# data-engineering-portfolio
-A collection of hands-on Data Engineering projects covering SQL, Data Modeling, Python, Data Pipelines, GCP and AI.
+# Data Engineering Portfolio
+
+## About Me
+
+Hi, I'm Vamsi Athota, a Data Engineer building practical expertise in modern data engineering.
+
+## Objective
+
+This repository documents my 30-day hands-on Data Engineering learning journey.
+
+## Learning Areas
+
+- SQL
+- Data Modeling
+- Python
+- ETL and ELT Pipelines
+- Data Quality and Testing
+- Google Cloud Platform
+- AI and Automation
+
+## Projects
+
+### 1. Streaming Audience Analytics
+
+An end-to-end data engineering project using fictional streaming audience data to analyze viewership, engagement and content performance.
+
+## Technologies
+
+- SQLite
+- Python
+- BigQuery
+- Cloud Run
+- Cloud Workflows
+- Git and GitHub
+
+## Learning Progress
+
+| Day | Topic | Status |
+|-----|-------|--------|
+| 01 | Data Grain and Counts | In Progress |
