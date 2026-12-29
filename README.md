@@ -20,7 +20,7 @@ This repository documents my 30-day hands-on Data Engineering learning journey.
 
 ## Projects
 
-### 1. Streaming Audience Analytics
+### 1. [Streaming Audience Analytics](streaming-audience-analytics/)
 
 An end-to-end data engineering project using fictional streaming audience data to analyze viewership, engagement and content performance.
 
@@ -35,25 +35,7 @@ An end-to-end data engineering project using fictional streaming audience data t
 
 ## Learning Progress
 
-## SQL Analysis
-
-| Day | Topic | Concepts | SQL Script |
-|-----|-------|----------|------------|
-| 01 | Data Grain and Record Counting | COUNT, DISTINCT, SUM, WHERE | [View SQL](sql/01_data_grain_and_counts.sql) |
-| 02 | NULL Handling and Aggregations | COUNT, AVG, COALESCE, IS NULL | [View SQL](sql/02_null_handling_and_aggregations.sql) |
-
-## Key Business Insights
-
-### Day 01 – Data Grain and Record Counting
-
-- A viewer can have multiple viewing sessions.
-- Counting sessions as viewers inflates audience metrics.
-- COUNT(DISTINCT viewer_id) provides the unique viewer count.
-
-### Day 02 – NULL Handling and Aggregations
-
-- Missing watch duration and zero watch duration have different meanings.
-- Average known watch duration is 15 minutes.
-- Replacing missing durations with zero reduces the average to 12.5 minutes.
-- Missing data should be reported alongside business KPIs.
-- Business rules should determine how missing values are handled.
+| Day | Topic | Status | Implementation |
+|-----|-------|--------|----------------|
+| 01 | Data Grain and Record Counting | ✅ Completed | [View SQL](streaming-audience-analytics/sql/01_data_grain_and_counts.sql) |
+| 02 | NULL Handling and Aggregations | ✅ Completed | [View SQL](streaming-audience-analytics/sql/02_null_handling_and_aggregations.sql) |
