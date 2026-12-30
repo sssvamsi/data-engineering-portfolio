@@ -35,6 +35,7 @@ One row represents one viewing session.
 |-----|-------|----------|------------|
 | 01 | Data Grain and Record Counting | COUNT, DISTINCT, SUM, WHERE | [View SQL](sql/01_data_grain_and_counts.sql) |
 | 02 | NULL Handling and Aggregations | COUNT, AVG, COALESCE, IS NULL | [View SQL](sql/02_null_handling_and_aggregations.sql) |
+| 03 | Grouping and Filtering Aggregated Data | GROUP BY, WHERE, HAVING, SUM, COUNT(DISTINCT), AVG, MAX, MIN, ORDER BY | [View SQL](sql/03_group_by_where_having.sql) |
 
 ## Key Business Insights
 
@@ -51,3 +52,12 @@ One row represents one viewing session.
 - Replacing missing durations with zero reduces the average to 12.5 minutes.
 - Missing data should be reported alongside business KPIs.
 - Business rules should determine how missing values are handled.
+
+### Day 03 – Grouping and Filtering Aggregated Data
+
+- Network X recorded 45 watch minutes, compared with 30 minutes for Network Y.
+- Both networks recorded an average known watch duration of 15 minutes.
+- Network X was the only network exceeding 35 total watch minutes.
+- Excluding zero and unknown watch durations reduced Network Y's unique viewer count from 2 to 1 without changing its total watch minutes.
+- Filtering conditions can affect audience metrics and engagement KPIs differently.
+- Aggregating session-level data enables network-level and viewer-level performance analysis.
