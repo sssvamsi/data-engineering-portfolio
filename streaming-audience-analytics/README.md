@@ -43,7 +43,7 @@ One row represents one viewing session.
 
 - A viewer can have multiple viewing sessions.
 - Counting sessions as viewers inflates audience metrics.
-- COUNT(DISTINCT viewer) provides the unique viewer count.
+- COUNT(DISTINCT viewer_id) provides the unique viewer count.
 
 ### Day 02 – NULL Handling and Aggregations
 
