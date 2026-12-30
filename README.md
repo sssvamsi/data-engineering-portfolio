@@ -39,3 +39,4 @@ An end-to-end data engineering project using fictional streaming audience data t
 |-----|-------|--------|----------------|
 | 01 | Data Grain and Record Counting | ✅ Completed | [View SQL](streaming-audience-analytics/sql/01_data_grain_and_counts.sql) |
 | 02 | NULL Handling and Aggregations | ✅ Completed | [View SQL](streaming-audience-analytics/sql/02_null_handling_and_aggregations.sql) |
+| 03 | Grouping and Filtering Aggregated Data | ✅ Completed | [View SQL](streaming-audience-analytics/sql/03_group_by_where_having.sql) |
