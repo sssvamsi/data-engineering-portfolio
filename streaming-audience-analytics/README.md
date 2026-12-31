@@ -11,14 +11,22 @@ A streaming platform wants to understand how viewers consume content across diff
 - How many minutes were watched?
 - Which network has the highest engagement?
 - How does viewership change over time?
+- How do missing and duplicate network mappings affect audience metrics?
+- How can data quality issues be identified before generating business reports?
 
 ## Dataset
 
-Fictional streaming audience viewing sessions.
+Fictional streaming audience viewing sessions and network reference data.
+
+| Table | Type | Description |
+|-------|------|-------------|
+| sessions | Fact Table | Stores individual viewing sessions and watch durations |
+| networks | Dimension Table | Stores network codes and their descriptive names |
 
 ## Data Grain
 
-One row represents one viewing session.
+- **sessions:** One row represents one viewing session.
+- **networks:** Each network code is expected to have one corresponding record.
 
 ## Learning Objectives
 
@@ -36,6 +44,7 @@ One row represents one viewing session.
 | 01 | Data Grain and Record Counting | COUNT, DISTINCT, SUM, WHERE | [View SQL](sql/01_data_grain_and_counts.sql) |
 | 02 | NULL Handling and Aggregations | COUNT, AVG, COALESCE, IS NULL | [View SQL](sql/02_null_handling_and_aggregations.sql) |
 | 03 | Grouping and Filtering Aggregated Data | GROUP BY, WHERE, HAVING, SUM, COUNT(DISTINCT), AVG, MAX, MIN, ORDER BY | [View SQL](sql/03_group_by_where_having.sql) |
+| 04 | SQL Joins and Data Quality Validation | INNER JOIN, LEFT JOIN, IS NULL, GROUP BY, HAVING, COUNT(DISTINCT), Join Fanout | [View SQL](sql/04_joins_and_data_quality.sql) |
 
 ## Key Business Insights
 
@@ -61,3 +70,13 @@ One row represents one viewing session.
 - Excluding zero and unknown watch durations reduced Network Y's unique viewer count from 2 to 1 without changing its total watch minutes.
 - Filtering conditions can affect audience metrics and engagement KPIs differently.
 - Aggregating session-level data enables network-level and viewer-level performance analysis.
+
+### Day 04 – SQL Joins and Data Quality Validation
+
+- The original dataset contains 6 viewing sessions, 3 unique viewers and 75 total watch minutes.
+- Missing Network Y from the dimension table reduced total watch minutes from 75 to 45 when using an INNER JOIN, resulting in 40% underreporting.
+- A LEFT JOIN preserved all 6 viewing sessions despite missing network information.
+- Duplicate Network X records increased the joined row count from 6 to 9 and total watch minutes from 75 to 120, resulting in 60% overreporting.
+- Unique session and viewer counts remained unchanged despite inflated watch minutes.
+- Network-level unique viewer counts cannot be directly summed to calculate overall audience reach because viewers may watch multiple networks.
+- Validating lookup key uniqueness, unmatched records and business metrics before and after joining helps maintain reporting accuracy.
